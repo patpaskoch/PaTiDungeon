@@ -37,7 +37,8 @@ Scope: Instanz (Name, Typ) und selbst gezeichnete Karte pro Instanz. Gruppengrö
 - [ ] PT-DUNGEON-013 Lock/Unlock (••• und `/pd lock` / `unlock`): gesperrt nicht verschiebbar
 - [ ] PT-DUNGEON-014 Größe (Scale) wirkt
 - [ ] PT-DUNGEON-015 Einstellungen öffnen (`/pd settings` und •••) und speichern
-- [ ] PT-DUNGEON-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
+- ~~PT-DUNGEON-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`~~
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [ ] PT-DUNGEON-017 Test Mode `/pd test` zeigt Beispieldaten
 - [ ] PT-DUNGEON-018 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
 - [ ] PT-DUNGEON-019 Keine Einrast-Einstellung mehr, Fenster frei verschiebbar
